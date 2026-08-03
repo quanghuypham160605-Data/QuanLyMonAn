@@ -1,0 +1,14 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+  <!-- Đồ uống Background -->
+  <path
+      android:fillColor="#00BCD4"
+      android:pathData="M12,2C6.48,2 2,6.48 2,12s4.48,10 10,10 10,-4.48 10,-10S17.52,2 12,2z"/>
+  <!-- Icon Ly nước -->
+  <path
+      android:fillColor="#FFFFFF"
+      android:pathData="M5,5h14l-1.68,14.28C17.18,20.41 16.21,21 15.08,21H8.92c-1.13,0 -2.1,-0.59 -2.24,-1.72L5,5zM7,3h10v2H7z"/>
+</vector>

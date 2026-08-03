@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/fragmentDanhSach"
+        android:title="Danh Sach"
+        android:icon="@android:drawable/ic_menu_agenda"/>
+
+    <item
+        android:id="@+id/fragmentThucDon"
+        android:title="Thực đơn"
+        android:icon="@android:drawable/ic_menu_add"/>
+
+    <item
+        android:id="@+id/fragmentThongKe"
+        android:title="Thong ke"
+        android:icon="@android:drawable/ic_menu_info_details"/>
+</menu>
