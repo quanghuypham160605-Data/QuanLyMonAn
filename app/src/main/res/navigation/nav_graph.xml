@@ -19,4 +19,9 @@
         android:name="com.example.quanlymonan.Fragment.FragmentThucDon"
         android:label="Thực đơn" />
 
+    <fragment
+        android:id="@+id/fragmentHoaDon"
+        android:name="com.example.quanlymonan.Fragment.FragmentHoaDon"
+        android:label="Hóa đơn thanh toán" />
+
 </navigation>

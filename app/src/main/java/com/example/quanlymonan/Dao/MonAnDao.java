@@ -5,7 +5,7 @@ import android.content.Context;
 import android.database.Cursor;
 import android.database.sqlite.SQLiteDatabase;
 
-import com.example.quanlymonan.DBHelper;
+import com.example.quanlymonan.Database.DBHelper;
 import com.example.quanlymonan.MonAn;
 
 import java.util.ArrayList;
